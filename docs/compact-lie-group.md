@@ -1,4 +1,4 @@
-# 分裂簡約Lie代数
+# コンパクトLie群
 
 [コンパクトLie群](files/compact-lie-group_20250810.pdf)
 
